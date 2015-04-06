@@ -18,9 +18,9 @@ See also [SupportedDevices].
 
 To get the current *retro* release:
 
-{{{
+```
 wget http://oph.mdrjr.net/neagix/get-current-release.cgi
-}}}
+```
 
 Then continue by reading [FlashingToSD].
 
@@ -35,7 +35,7 @@ Please also read [Goals] to know more about the underlying philosophy.
 Features
 ========
 
-  *  very small (<200M packed), based on [http://odroid.us/mediawiki/index.php?title=Debian_Wheezy_Instructions odroid.us base rootfs] image
+  *  very small (<200M packed), based on [odroid.us base rootfs](http://odroid.us/mediawiki/index.php?title=Debian_Wheezy_Instructions) image
   *  using stable 3.0 kernel with wifi support
   *  24bit HDMI output
   *  X11 hardware accelerated EGL, GLESv1 and GLESv2 (through Hardkernel's proprietary drivers)
@@ -71,4 +71,4 @@ If you plug your ODROID through ethernet it will get a DHCP address, then you ca
 
 If you plan to use the device in any place with public access, it's advised to change the passwords. See also [Customization].
 
-See [http://www.debian-administration.org/articles/152 these instructions] to enable password-less login.
+See [these instructions](http://www.debian-administration.org/articles/152) to enable password-less login.
