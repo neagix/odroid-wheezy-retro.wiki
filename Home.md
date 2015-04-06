@@ -8,7 +8,7 @@ odroid-wheezy-retro is a packaged SD image containing a minimal Debian Wheezy fo
 
 It comes in 3 _flavours_:
 
-  # *minimal*, a _bare metal_ Debian Wheezy with nothing more than the strictly necessary minimum to boot into X11 with [HardwareAcceleration hardware acceleration] support. Perfect for server purposes; does not come pre-installed with development packages and tools
+  # *minimal*, a _bare metal_ Debian Wheezy with nothing more than the strictly necessary minimum to boot into X11 with [hardware acceleration](HardwareAcceleration) support. Perfect for server purposes; does not come pre-installed with development packages and tools
   # *devel*, same as minimal but preinstalled with development packages and tools
   # *retro*, this is the default, it's a devel distro containing also some binaries (RetroArch, es2gears, glmark2-es2)
 
