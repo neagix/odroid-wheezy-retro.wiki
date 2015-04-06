@@ -69,6 +69,6 @@ If you plug your ODROID through ethernet it will get a DHCP address, then you ca
   * root / root
   * emuser / emuser
 
-If you plan to use the device in any place with public access, it's advised to change the passwords. See also [Customization].
+If you plan to use the device in any place with public access, it's advised to change the passwords. See also <Customization>.
 
 See [these instructions](http://www.debian-administration.org/articles/152) to enable password-less login.
