@@ -57,7 +57,7 @@ Flash the downloaded SD image and then enlarge the second partition (EXT4) to co
 
 When logged in as _emuser_ you can fetch retroarch and related cores by entering the sources directory and running *setup-retro.sh*. You are invited to check what the script does to better understand, see also [RetroArch]
 
-You are also invited to customize it, see [Customization].
+You are also invited to customize it, see [Customization](Customization).
 
 If you have an issue with a specific piece of software please submit issues (or ask for support) on their relative project facilities. The issue tracker on this project shall be used for issues/improvements of the specific SD images.
 
@@ -69,6 +69,6 @@ If you plug your ODROID through ethernet it will get a DHCP address, then you ca
   * root / root
   * emuser / emuser
 
-If you plan to use the device in any place with public access, it's advised to change the passwords. See also <Customization>.
+If you plan to use the device in any place with public access, it's advised to change the passwords. See also [Customization](Customization).
 
 See [these instructions](http://www.debian-administration.org/articles/152) to enable password-less login.
