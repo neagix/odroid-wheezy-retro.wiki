@@ -1,5 +1,8 @@
-#summary What is odroid-wheezy-retro?
-= Introduction =
+What is odroid-wheezy-retro?
+----------------------------
+
+Introduction
+============
 
 odroid-wheezy-retro is a packaged SD image containing a minimal Debian Wheezy for ODROID devices (http://hardkernel.com/), very lightweight and thus tailored for development.
 
@@ -29,7 +32,8 @@ It is a good starting point for any development/hobby/emulation needs you might 
 
 Please also read [Goals] to know more about the underlying philosophy.
 
-= Features =
+Features
+========
 
   *  very small (<200M packed), based on [http://odroid.us/mediawiki/index.php?title=Debian_Wheezy_Instructions odroid.us base rootfs] image
   *  using stable 3.0 kernel with wifi support
@@ -46,7 +50,8 @@ The first time you boot the image it will automatically re-generate SSH keys and
 
 Original release blog post: http://neagix.blogspot.com/2013/05/neagix-excellent-and-unofficial-debian.html
 
-= How to use =
+How to use
+==========
 
 Flash the downloaded SD image and then enlarge the second partition (EXT4) to cover all your available space, see [FlashingToSD].
 
@@ -56,7 +61,8 @@ You are also invited to customize it, see [Customization].
 
 If you have an issue with a specific piece of software please submit issues (or ask for support) on their relative project facilities. The issue tracker on this project shall be used for issues/improvements of the specific SD images.
 
-= Default credentials =
+Default credentials
+===================
 
 If you plug your ODROID through ethernet it will get a DHCP address, then you can connect via SSH.
 
